@@ -1,0 +1,102 @@
+.daniel{
+    background-color:hsl(263, 55%, 52%);
+    grid-column: 1 / span 2;
+    border-radius: 10px;
+   
+}
+.jonathan{
+    background-color: hsl(217, 19%, 35%);
+    grid-column: 3 ;
+    border-radius: 10px;
+ 
+}
+.patrick{
+    background-color: hsl(219, 29%, 14%);
+    grid-column: 2 / span 2;
+    border-radius: 10px;
+}
+.janette{
+    background-color: hsl(0, 0%, 100%);
+    grid-column: 1;
+    border-radius: 10px;
+}
+
+
+.kira{
+    background-color: hsl(0, 0%, 100%);
+    grid-column: 4 / span 3;
+    grid-row: 1 / span 2 ;
+    border-radius: 10px;
+}
+.kira .info2{
+    color: hsl(217, 19%, 35%);
+}
+.kira .info1{
+    color: hsl(217, 19%, 35%);
+}
+.container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 2rem;
+    margin: 2rem;
+}
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+     .daniel,
+    .jonathan,
+    .patrick,
+    .janette,
+    .kira {
+        grid-column: auto;
+        grid-row: auto;
+    }
+    
+}
+body{
+    background-color:hsl(214, 17%, 92%);
+    font-family: 'Barlow Semi Condensed', sans-serif; ;
+}
+.texto1{
+    color: hsl(214, 17%, 92%); 
+}
+.texto2{
+    color: hsl(224, 10%, 45%);
+}
+img{
+    border-radius: 50%;
+}
+.card{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+   
+}
+
+
+.nombre{
+    color:  hsl(214, 17%, 92%);
+}
+.nombre2{
+    color: hsl(214, 17%, 92%);
+    font-size: 13px;
+}
+.info1{
+    color: hsl(217, 19%, 35%);
+}
+.info2{
+    color: hsl(217, 19%, 35%);
+    font-size: 13px;
+}
+
+.daniel,
+.jonathan,
+.patrick,
+.janette,
+.kira{
+    padding: 1.5rem;   /* antes 2rem */
+}
+
+
+
